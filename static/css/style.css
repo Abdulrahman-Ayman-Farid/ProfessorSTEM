@@ -2895,3 +2895,38 @@ body{
   0%, 100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.45); }
   50% { box-shadow: 0 0 0 14px rgba(99, 102, 241, 0); }
 }
+
+/* Scroll-reveal for home page sections */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+.reveal.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Card hover lift */
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+}
+/* Feature icon glow on hover */
+.feature-icon-glow {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.feature-icon-glow:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 24px rgba(99, 102, 241, 0.5);
+}
+/* Stats number count-up highlight */
+.stat-highlight {
+  background: linear-gradient(90deg, #6366f1, #ec4899);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
